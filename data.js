@@ -27,7 +27,7 @@ window.DEFAULT_ENTREPRENEUR_PROFILE = {
       "Succeeding J. R. D. Tata as Chairman of Tata Sons in March 1991 at the onset of India’s economic liberalization, he unified group companies under the Tata brand and executed landmark cross-border acquisitions including Tetley (2000), Corus Group (2007), and Jaguar Land Rover (2008). Over 60% of Tata revenues eventually originated outside India across more than 100 countries.",
       "After retiring on his 75th birthday on December 28, 2012 (and briefly serving again as interim Chairman in 2016–2017), he chaired Tata Trusts—directing endowments to cancer care, higher education at Cornell, Harvard, and MIT, and Mumbai’s Small Animal Hospital—while personally and via RNT Associates backing more than 35 startups."
     ],
-    portraitImage: "images/portrait.jpg",
+    portraitImage: "portrait.jpg",
     portraitAlt:
       "Editorial monochrome portrait representing Ratan Naval Tata in a tailored charcoal suit",
     portraitCaption: "Bombay House Archive · Monograph Edition",
@@ -100,7 +100,7 @@ window.DEFAULT_ENTREPRENEUR_PROFILE = {
       region: "United Kingdom · Global",
       duration: "2008 – 2013",
       featured: true,
-      coverImage: "images/jaguar-land-rover.jpg",
+      coverImage: "jaguar-land-rover.jpg",
       coverAlt: "Sculpted dark metallic grand touring sedan in a charcoal studio",
       summary:
         "In 2008, Tata Motors completed a $2.3 billion all-cash acquisition of Jaguar and Land Rover from Ford Motor Company—widely questioned amid the global financial crisis, yet quickly turned into Tata Motors’ primary profit engine.",
@@ -137,7 +137,7 @@ window.DEFAULT_ENTREPRENEUR_PROFILE = {
       organization: "Tata Steel",
       region: "United Kingdom · Netherlands · India",
       duration: "2006 – 2010",
-      coverImage: "images/corus-steel.jpg",
+      coverImage: "corus-steel.jpg",
       coverAlt: "Molten amber steel pouring inside a vast dark steelworks foundry",
       summary:
         "After a fiercely contested bidding war against Brazilian rival CSN, Tata Steel acquired Anglo-Dutch steelmaker Corus Group plc for £6.2 billion (608 pence per share, roughly $12–13 billion)—creating a top-ten global steel producer overnight.",
@@ -169,7 +169,7 @@ window.DEFAULT_ENTREPRENEUR_PROFILE = {
       organization: "Tata Motors",
       region: "Pantnagar · Sanand, India",
       duration: "1998 – 2010",
-      coverImage: "images/tata-nano.jpg",
+      coverImage: "tata-nano.jpg",
       coverAlt: "Minimalist compact urban city car profile inside a dark concrete gallery",
       summary:
         "Starting with the indigenous Tata Indica (launched December 1998), Ratan Tata pushed automotive design boundaries further with the Tata Nano—opening bookings in March 2009, beginning deliveries from Pantnagar in July 2009, and inaugurating the dedicated Sanand mother plant in June 2010.",
@@ -202,7 +202,7 @@ window.DEFAULT_ENTREPRENEUR_PROFILE = {
       organization: "Tata Consumer Products",
       region: "United Kingdom · North America · India",
       duration: "2000 – 2005",
-      coverImage: "images/tetley-tea.jpg",
+      coverImage: "tetley-tea.jpg",
       coverAlt: "Matte black cast-iron teapot, dark cup, and loose tea leaves on slate stone",
       summary:
         "In 2000, Tata Tea (now Tata Consumer Products) acquired UK tea icon Tetley Group for approximately £271 million ($450 million) via a leveraged buyout—marking the first major acquisition of a global consumer brand by an Indian enterprise.",
@@ -234,7 +234,7 @@ window.DEFAULT_ENTREPRENEUR_PROFILE = {
       organization: "Tata Consultancy Services",
       region: "India · North America · Europe",
       duration: "2004 – 2012",
-      coverImage: "images/tcs-campus.jpg",
+      coverImage: "tcs-campus.jpg",
       coverAlt: "Modern glass corporate campus illuminated with warm tungsten light at twilight",
       summary:
         "In July–August 2004, Tata Consultancy Services completed its historic initial public offering—raising approximately ₹5,420 crore ($1.17 billion), India’s first $1 billion+ private-sector IPO and the foundation for a global IT powerhouse.",
